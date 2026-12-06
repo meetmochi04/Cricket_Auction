@@ -1,0 +1,48 @@
+body {
+  background: linear-gradient(to right, #000000, #0f2027);
+  color: white;
+  text-align: center;
+  font-family: Poppins;
+}
+
+.start-box {
+  margin-top: 100px;
+}
+
+select, input {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+}
+
+button {
+  padding: 12px 20px;
+  margin: 8px;
+  border-radius: 10px;
+  background: linear-gradient(45deg,#00c6ff,#0072ff);
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.player {
+  display: inline-block;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.player img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+#balls span {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px;
+  background: cyan;
+  border-radius: 50%;
+  color: black;
+  font-weight: bold;
+}
